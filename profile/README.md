@@ -2,7 +2,13 @@
 
 We build tools for people who buy, sell and operate industrial equipment.
 
-[Explore 27 live demos](https://davidschweickart.github.io/schweickartequipment/) · [Source code and guides](https://github.com/davidschweickart/schweickartequipment) · [David Schweickart](https://davidschweickart.com)
+## Applications
+
+- [American Industrial Intelligence](https://davidschweickart.github.io/schweickartequipment/intelligence/) — Compare manufacturing locations and trace acquisitions.
+- [Commercial Revenue Recovery](https://davidschweickart.github.io/schweickartequipment/apps/recovery/) — Match contracts, receipts and invoice exports locally.
+- [Industrial Research Agent](https://davidschweickart.github.io/schweickartequipment/apps/research/) — Investigate a company and export a cited brief.
+
+[Supporting examples](https://davidschweickart.github.io/schweickartequipment/) · [Source code and guides](https://github.com/davidschweickart/schweickartequipment) · [David Schweickart](https://davidschweickart.com)
 
 ## Project boards
 
