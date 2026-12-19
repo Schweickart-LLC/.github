@@ -2,7 +2,11 @@
 
 We build tools for people who buy, sell and operate industrial equipment.
 
-[Explore 23 live demos](https://davidschweickart.github.io/schweickartequipment/) · [Source code and guides](https://github.com/davidschweickart/schweickartequipment) · [David Schweickart](https://davidschweickart.com)
+[Explore 27 live demos](https://davidschweickart.github.io/schweickartequipment/) · [Source code and guides](https://github.com/davidschweickart/schweickartequipment) · [David Schweickart](https://davidschweickart.com)
+
+## Project boards
+
+[Industrial Intelligence & Research](https://github.com/orgs/Schweickart-LLC/projects/1) · [AI Agents & Automation](https://github.com/orgs/Schweickart-LLC/projects/2) · [Commercial & Financial Tools](https://github.com/orgs/Schweickart-LLC/projects/3) · [Equipment & Logistics](https://github.com/orgs/Schweickart-LLC/projects/4) · [Media & Creative Technology](https://github.com/orgs/Schweickart-LLC/projects/5)
 
 ## Start with a business question
 
