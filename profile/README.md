@@ -1,8 +1,14 @@
 # Schweickart LLC
 
-We build tools for people who buy, sell and operate industrial equipment.
+We document how industrial teams trace supplier ownership, check manufacturing records and review commercial decisions. Follow the evidence from a public filing to a finding you can verify.
 
-## Applications
+**[Explore systems and data](https://davidschweickart.github.io/schweickartequipment/)** · [Workflow diagram](https://github.com/davidschweickart/schweickartequipment/tree/main/systems) · [Agent roles](https://davidschweickart.github.io/schweickartequipment/#agents) · [Research](https://davidschweickart.github.io/schweickartequipment/#research)
+
+## Public datasets
+
+[Browse the data dictionary and downloads](https://github.com/davidschweickart/schweickartequipment/tree/main/data). Each observation includes a citation. Compare planned facilities with manufacturing disclosures before drawing conclusions about production capacity.
+
+## Supporting examples
 
 - [American Industrial Intelligence](https://davidschweickart.github.io/schweickartequipment/intelligence/) — Compare manufacturing locations and trace acquisitions.
 - [Commercial Revenue Recovery](https://davidschweickart.github.io/schweickartequipment/apps/recovery/) — Match contracts, receipts and invoice exports locally.
